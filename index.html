@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakso Du Di Dam - Kenyal & Gurih</title>
+    <meta name="description" content="Nikmati kelezatan Bakso Du Di Dam. Bakso sapi yang kenyal dengan kuah gurih spesial. Pesan sekarang!">
+    <link rel="icon" type="image/png" href="fav32.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap">
+</noscript>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" media="print" onload="this.media='all'">
+    <!-- bg -->
+    <link rel="preload" as="image" href="dudidam_bg.webp">
+    <style>
+        :root {
+            --primary: #D35400;
+            --secondary: #C0392B;
+            --dark: #2C3E50;
+            --light: #FDF2E9;
+            --white: #FFFFFF;
+            --green-wa: #25D366;
+            --green: green;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        /* --- NAVBAR --- */
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+/* --- TESTIMONIAL SECTION --- */
+        #testimonials {
+            background: var(--white);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 20px;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--primary);
+        }
+
+        .testimonial-card i.quote-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 2rem;
+            color: rgba(211, 84, 0, 0.1);
+        }
+
+        .stars {
+            color: #f1c40f;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .customer-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .customer-info strong {
+            color: var(--dark);
+            font-size: 1rem;
+        }
+
+        .customer-info span {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* --- HERO SECTION --- */
+        #home {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('dudidam_bg.webp');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 70px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 15px rgba(211, 84, 0, 0.4);
+            border: 2px solid var(--primary);
+        }
+
+        .btn:hover {
+            background: transparent;
+            border-color: white;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+            margin-left: 15px;
+        }
+        
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* --- SECTION GENERAL --- */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* --- MENU DISPLAY SECTION --- */
+        #menu-display {
+            background: var(--white);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-card {
+            background: var(--light);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Gambar Menu 1:1 + Cursor Pointer */
+        .menu-img {
+            width: 100%;
+            aspect-ratio: 1 / 1; 
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            cursor: pointer; /* Menandakan bisa diklik */
+            transition: filter 0.3s;
+        }
+
+        .menu-img:hover {
+            filter: brightness(1.1); /* Sedikit terang saat hover */
+        }
+        
+        /* Badge Popular */
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 1; /* Agar di atas gambar */
+            pointer-events: none; /* Agar klik tembus ke gambar */
+        }
+
+        .menu-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .menu-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .menu-info .price {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .btn-menu {
+            display: inline-block;
+            background: var(--dark);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .btn-menu:hover {
+            background: var(--primary);
+        }
+
+        /* --- ABOUT SECTION --- */
+        #about {
+            background-color: var(--light);
+            text-align: center;
+        }
+        
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--dark);
+            color: #888;
+            text-align: center;
+            padding: 30px;
+        }
+        
+        footer strong {
+            color: white;
+        }
+
+        /* ========================================= */
+        /* CSS UNTUK MODAL LIGHTBOX (ZOOM GAMBAR)   */
+        /* ========================================= */
+        .lightbox-modal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            z-index: 2000; /* Di atas segalanya */
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9); /* Latar hitam transparan */
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.2);
+            animation: zoomIn 0.3s ease;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .close-lightbox {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .close-lightbox:hover,
+        .close-lightbox:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero-content h1 { font-size: 2.2rem; }
+            .btn-outline { display: block; margin: 15px auto 0; width: fit-content; }
+            .menu-grid { grid-template-columns: 1fr; padding: 0 10px; }
+            .close-lightbox { top: 10px; right: 15px; font-size: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Modal Lightbox (Untuk Zoom Gambar) -->
+    <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
+        <span class="close-lightbox" onclick="closeLightbox(event)">&times;</span>
+        <img class="lightbox-content" id="lightboxImg">
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container navbar">
+            <a href="#home" class="logo">Bakso Du Di Dam</a>
+            <ul class="nav-links">
+                <li><a href="#home"><b>Home</b></a></li>
+                <li><a href="#menu-display"><b>Menu</b></a></li>
+                <li><a href="#about"><b>Tentang</b></a></li>
+                <li><a href="pesan.html"><b>Pesan</b></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container hero-content">
+            <h1>Bakso Du Di Dam</h1>
+            <p>Rasakan kelezatan bakso kenyal dengan kuah gurih yang hangat. Terbuat dari daging sapi pilihan, cocok untuk dinikmati rame-rame, bersama keluarga maupun sendiri.</p>
+            <a href="pesan.html" class="btn"><i class="fas fa-shopping-bag"></i> Pesan Sekarang</a>
+            </div>
+    </section>
+
+    <!-- Menu Display Section -->
+    <section id="menu-display">
+        <div class="container">
+            <div class="section-title">
+                <h2>Menu Rekomendasi</h2>
+                <p>Klik foto untuk memperbesar.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu 1 -->
+                <div class="menu-card">
+                    <!-- Tambahkan onclick untuk lightbox -->
+                    <div class="menu-img" style="background-image: url('dudidam_sahabat.webp');" onclick="openLightbox(this.style.backgroundImage)">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Bakso Sahabat</h3>
+                        <span class="price">Rp 15.000</span>
+                        <a href="pesan.html" class="btn-menu">Pesan <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Menu 2 -->
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('dudidam_teman.webp');" onclick="openLightbox(this.style.backgroundImage)">
+                       <span class="badge" style="background: var(--green);">Baru</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Bakso Teman</h3>
+                        <span class="price">Rp 13.000</span>
+                        <a href="pesan.html" class="btn-menu">Pesan <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Menu 3 -->
+                <div class="menu-card">
+                    <div class="menu-img" style="background-image: url('dudidam_kenal.webp');" onclick="openLightbox(this.style.backgroundImage)">
+                        <span class="badge" style="background: var(--primary);">Rekomendasi</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Bakso Kenal</h3>
+                        <span class="price">Rp 10.000</span>
+                        <a href="pesan.html" class="btn-menu">Pesan <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tombol Lihat Semua -->
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="pesan.html" class="btn" style="background: var(--dark); box-shadow: none;">
+                    Semua Menu <i class="fas fa-arrow-circle-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kenapa Bakso Du Di Dam?</h2>
+            </div>
+            <div class="about-text">
+                <p><strong>Bakso Du Di Dam</strong> berkomitmen menyajikan bakso dengan kualitas terbaik. Kami menggunakan daging sapi pilihan, sehingga menghasilkan tekstur bakso yang <em>kenyal</em> dan <em>berdaging</em>.</p>
+                <p>Bumbu rahasia dan kuah kaldu sapi yang gurih menjadi ciri khas kami. Tersedia layanan dine in dan take away.</p>
+            </div>
+        </div>
+
+<div style="text-align: center; margin-top:35px;">
+                <a href="https://g.page/r/CQqcz5focGK-EAE/review" target="_blank" class="btn" style="background: #4285F4; border-color: #4285F4;">
+                    <i class="fab fa-google"></i> Tulis dan Cek Review
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>Bakso Du Di Dam</strong>. Nikmatnya Selangit, Bayarna Saalit.</p>
+            
+            <p style="font-size: 0.9rem; margin-top: 5px;">
+                <a href="https://maps.google.com/?q=Jl.+Kampung+Jalibaru+No.+31,+Desa+Mekarjaya,+Kec.+Ciomas,+Bogor" 
+                   target="_blank" 
+                   style="color: white; text-decoration: none;">
+                    <i class="fas fa-map-marker-alt" style="color: var(--primary);"></i> 
+                    Jl. Kampung Jalibaru No. 31, Desa Mekarjaya, Kec. Ciomas, Bogor
+                </a>
+            </p>
+
+            <p style="font-size: 1rem; margin-top: 10px;"><strong>Buka 08.00 - 20.00 WIB</strong></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk Lightbox -->
+    <script>
+        function openLightbox(bgImageUrl) {
+            const modal = document.getElementById("lightboxModal");
+            const modalImg = document.getElementById("lightboxImg");
+            
+            // Ekstrak URL dari properti CSS background-image
+            const url = bgImageUrl.replace(/url\(["']?([^'"]+)["']?\)/i, '$1');
+            
+            modalImg.src = url;
+            modal.style.display = "flex";
+            document.body.style.overflow = "hidden"; // Nonaktifkan scroll
+        }
+
+        function closeLightbox(event) {
+            const modal = document.getElementById("lightboxModal");
+            // Menutup hanya jika mengklik area di luar gambar atau tombol X
+            if (event.target === modal || event.target.className === 'close-lightbox') {
+                modal.style.display = "none";
+                document.body.style.overflow = "auto"; // Aktifkan scroll kembali
+            }
+        }
+    </script>
+</body>
+</html>
